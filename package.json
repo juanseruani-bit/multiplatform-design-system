@@ -1,0 +1,23 @@
+{
+  "name": "multiplatform-design-system",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Multi-platform design system reference architecture: 3-tier semantic tokens shared across a Web (MUI 7) library and a Mobile (React Native) library, with live documentation and governance.",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm --workspace=@ds/docs run dev",
+    "build": "npm --workspace=@ds/tokens run build && npm --workspace=@ds/web run build && npm --workspace=@ds/docs run build",
+    "typecheck": "npm --workspace=@ds/tokens run typecheck && npm --workspace=@ds/web run typecheck && npm --workspace=@ds/mobile run typecheck && npm --workspace=@ds/docs run typecheck",
+    "tokens:export": "node scripts/export-tokens-json.mjs",
+    "release:notes": "node scripts/release-notes.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
