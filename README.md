@@ -2,6 +2,7 @@
 
 A clean, NDA-free **reference architecture** demonstrating how to structure, theme, document, and govern a multi-platform design system across Web and Mobile without forcing a single UI runtime.
 
+> **Live catalog:** [multiplatform-design-system.vercel.app](https://multiplatform-design-system.vercel.app)  
 > **Case study:** [Read the full design system case study](https://portfolio-plum-delta-el2gvdcqib.vercel.app/proyectos/design-system)
 
 ## Core Principles
